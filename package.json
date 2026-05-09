@@ -50,7 +50,7 @@
     "wiki:sync": "node ./scripts/sync-wiki.mjs"
   },
   "devDependencies": {
-    "@changesets/cli": "^2.27.9",
+    "@changesets/cli": "^2.31.0",
     "@igniter-js/eslint-config": "*",
     "@igniter-js/typescript-config": "*",
     "@types/ioredis": "^4.28.10",
