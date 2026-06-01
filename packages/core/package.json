@@ -105,7 +105,7 @@
     "eslint": "^8.57.0",
     "tsup": "^8.3.5",
     "typescript": "^5.6.3",
-    "vitest": "^2.1.4",
+    "vitest": "^4.1.8",
     "zod": "3.25.67"
   },
   "dependencies": {
