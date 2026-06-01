@@ -105,14 +105,14 @@
     "eslint": "^8.57.0",
     "tsup": "^8.3.5",
     "typescript": "^5.6.3",
-    "vitest": "^2.1.4",
+    "vitest": "^4.1.0",
     "zod": "3.25.67"
   },
   "dependencies": {
     "@scalar/core": "^0.3.11",
     "chalk": "4.1.2",
     "glob": "^11.0.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "rou3": "^0.5.1",
     "uncrypto": "^0.1.3"
   },
