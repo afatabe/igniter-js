@@ -20,7 +20,7 @@
   "devDependencies": {
     "@igniter-js/core": "*",
     "ioredis": "^5.3.2",
-    "vitest": "^2.1.4",
+    "vitest": "^4.1.8",
     "typescript": "^5.6.3"
   },
   "peerDependencies": {
