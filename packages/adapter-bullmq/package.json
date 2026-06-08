@@ -22,7 +22,7 @@
   "devDependencies": {
     "@igniter-js/core": "*",
     "bullmq": "^4.10.3",
-    "vitest": "^2.1.4",
+    "vitest": "^3.2.6",
     "zod": "^3.23.8",
     "typescript": "^5.6.3"
   },
